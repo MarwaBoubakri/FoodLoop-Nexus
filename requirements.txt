@@ -1,0 +1,9 @@
+gurobipy
+pandas
+numpy
+openpyxl
+streamlit
+plotly
+folium
+pytest
+python-dotenv
