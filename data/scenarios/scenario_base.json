@@ -1,0 +1,9 @@
+{
+  "scenario_name": "Base",
+  "surplus_availability_factor": 1.0,
+  "redistribution_demand_factor": 1.0,
+  "processing_capacity_factor": 1.0,
+  "transport_cost_factor": 1.0,
+  "energy_cost_factor": 1.0,
+  "facility_failure": null
+}

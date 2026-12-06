@@ -1,0 +1,4 @@
+activity,resource,period,requirement_per_unit
+processing,Electricity,1,2.0
+processing,Packaging,1,0.5
+processing,Labor_hours,1,0.2

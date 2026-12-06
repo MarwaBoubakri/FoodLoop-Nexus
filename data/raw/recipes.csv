@@ -1,0 +1,5 @@
+product,finished_product,raw_per_unit,unit_revenue,unit_cost,setup_cost,max_production
+Apples,Apple_puree,1.2,5.0,1.8,25,60
+Carrots,Carrot_soup,1.1,4.5,1.5,20,50
+Bread,Breadcrumbs,1.0,3.0,0.8,10,40
+Tomatoes,Tomato_sauce,1.3,5.5,2.0,25,45

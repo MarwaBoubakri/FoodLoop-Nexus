@@ -1,0 +1,5 @@
+supplier,product,period,available_quantity,unit_cost,fixed_cost,quality_ok
+Market_A,Apples,1,120,1.2,15,1
+Farm_B,Carrots,1,90,0.9,12,1
+Bakery_C,Bread,1,70,0.5,8,1
+Market_D,Tomatoes,1,100,1.0,10,1

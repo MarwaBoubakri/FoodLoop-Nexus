@@ -1,0 +1,5 @@
+facility,facility_type,capacity,fixed_cost,variable_cost,required
+Center_North,collection,180,80,0.4,1
+ColdStore_East,cold_storage,160,100,0.5,1
+Plant_South,processing,120,120,0.8,1
+Compost_West,organic,180,70,0.3,1

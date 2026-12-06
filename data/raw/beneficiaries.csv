@@ -1,0 +1,10 @@
+beneficiary,product,demand,priority
+Association_A,Apples,45,3
+Association_A,Carrots,30,3
+Association_A,Bread,25,3
+Association_B,Apples,35,2
+Association_B,Carrots,35,2
+Association_B,Bread,20,2
+School_C,Apples,20,4
+School_C,Carrots,15,4
+School_C,Bread,15,4

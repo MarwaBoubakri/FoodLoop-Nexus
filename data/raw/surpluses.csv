@@ -1,0 +1,5 @@
+product,quantity,eligible_redistribution,eligible_transformation,eligible_organic,value_redistribution,value_transformation,value_organic
+Apples,120,1,1,1,8,7,2
+Carrots,90,1,1,1,7,6,2
+Bread,70,1,1,1,9,5,1
+Tomatoes,100,1,1,1,8,7,2
