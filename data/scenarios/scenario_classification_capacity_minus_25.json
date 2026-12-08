@@ -1,0 +1,12 @@
+{
+  "scenario_name": "Capacite de classification -25%",
+  "surplus_availability_factor": 1.0,
+  "redistribution_demand_factor": 1.0,
+  "processing_capacity_factor": 1.0,
+  "classification_capacity_factor": 0.75,
+  "classification_handling_cost_factor": 1.0,
+  "collection_delay_days": 0,
+  "transport_cost_factor": 1.0,
+  "energy_cost_factor": 1.0,
+  "facility_failure": null
+}
