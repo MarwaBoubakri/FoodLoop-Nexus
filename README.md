@@ -559,13 +559,19 @@ pip install -r requirements.txt
 
 ### Lancer l'application
 
-Le point d'entrée de l'application sera :
+Le point d'entrée de l'application est :
 
 ```bash
-streamlit run src/main.py
+streamlit run src/interface/app.py
 ```
 
-Remarque : les instructions d'exécution seront actualisées au fur et à mesure de l'avancement de l'implémentation.
+La licence Gurobi doit être active pour exécuter les huit modules. Le module 3 peut utiliser SciPy/HiGHS comme solveur de secours pour les essais locaux sans Gurobi.
+
+### Module 3 et scénarios
+
+Les hypothèses, variables, contraintes, limites et scénarios du modèle de classification sont décrits dans [docs/mathematical_models/module_03_classification.md](docs/mathematical_models/module_03_classification.md). Les quantités et coûts du jeu de données fourni sont des exemples synthétiques à valider et remplacer par des données sourcées avant toute interprétation opérationnelle.
+
+L'interface permet de lancer un scénario ou de comparer les scénarios disponibles. La comparaison exécute le pipeline complet pour chaque scénario, puis restaure les fichiers de résultats du scénario sélectionné. Des CSV facultatifs peuvent remplacer les paramètres du profil produit ou réduire les capacités du module 3; les quantités collectées restent celles calculées par le module 1, et les capacités importées sont plafonnées par celles du module 2.
 
 ---
 

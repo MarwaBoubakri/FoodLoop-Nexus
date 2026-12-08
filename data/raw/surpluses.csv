@@ -1,5 +1,5 @@
-product,quantity,eligible_redistribution,eligible_transformation,eligible_organic,value_redistribution,value_transformation,value_organic
-Apples,120,1,1,1,8,7,2
-Carrots,90,1,1,1,7,6,2
-Bread,70,1,1,1,9,5,1
-Tomatoes,100,1,1,1,8,7,2
+product,quantity,remaining_shelf_life_days,eligible_redistribution,eligible_transformation,eligible_organic,value_redistribution,value_transformation,value_organic,handling_cost_redistribution,handling_cost_transformation,handling_cost_organic
+Apples,120,4,1,1,1,8,7,2,1.1,1.4,0.3
+Carrots,90,7,1,1,1,7,6,2,1.0,1.3,0.3
+Bread,70,2,1,1,1,9,5,1,0.8,1.1,0.2
+Tomatoes,100,3,1,1,1,8,7,2,1.2,1.5,0.3

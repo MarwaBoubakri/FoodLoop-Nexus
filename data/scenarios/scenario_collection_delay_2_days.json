@@ -1,0 +1,12 @@
+{
+  "scenario_name": "Retard de collecte de 2 jours",
+  "surplus_availability_factor": 1.0,
+  "redistribution_demand_factor": 1.0,
+  "processing_capacity_factor": 1.0,
+  "classification_capacity_factor": 1.0,
+  "classification_handling_cost_factor": 1.0,
+  "collection_delay_days": 2,
+  "transport_cost_factor": 1.0,
+  "energy_cost_factor": 1.0,
+  "facility_failure": null
+}
